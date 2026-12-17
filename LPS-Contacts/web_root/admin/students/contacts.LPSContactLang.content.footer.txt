@@ -1,0 +1,2 @@
+<!-- LPS Contact Language: contacts.html insertion -->
+<script src="/admin/javascript/LPSContactLang.js"></script>

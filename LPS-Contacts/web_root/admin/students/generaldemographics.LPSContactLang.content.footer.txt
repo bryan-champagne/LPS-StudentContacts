@@ -1,0 +1,2 @@
+<!-- LPS Contact Language: generaldemographics.html insertion (LPSGDC contacts table) -->
+<script src="/admin/javascript/LPSContactLang.js"></script>

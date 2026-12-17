@@ -3,7 +3,7 @@
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation='http://plugin.powerschool.pearson.com plugin.xsd'
 	name="LPS Student Contacts"
-	version="0.1"
+	version="0.2"
 	description="Customize Student Contacts page">
 	<publisher name="Logan Arias">
 		<contact email="Logan.Arias@lawrence.k12.ma.us" />

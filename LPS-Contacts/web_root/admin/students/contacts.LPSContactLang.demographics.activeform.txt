@@ -1,0 +1,66 @@
+<fieldset id="lps-contact-language-fields" class="box-round">
+    <legend>Contact Language</legend>
+    <div class="fluid-form">
+        <div>
+            <div id="lps-interpreter-required-div">
+                <input type="checkbox"
+                       id="lps-interpreter-required-input"
+                       name="lps-interpreter-required-input"
+                       data-ng-init="context.currentContact.initExtensionModel('person.u_person_lps.interpreterrequired')"
+                       data-ng-model="context.currentContact.extensionModel['person.u_person_lps.interpreterrequired']"
+                       data-fls-disabled="context.newContact">
+                <label for="lps-interpreter-required-input">Interpreter Required</label>
+            </div>
+            <div id="lps-written-language1-div">
+                <label for="lps-written-language1-input">Written Language 1</label>
+                <input type="text"
+                       id="lps-written-language1-input"
+                       name="lps-written-language1-input"
+                       maxlength="100"
+                       data-ng-init="context.currentContact.initExtensionModel('person.u_person_lps.writtenlanguage1')"
+                       data-ng-model="context.currentContact.extensionModel['person.u_person_lps.writtenlanguage1']"
+                       data-fls-disabled="context.newContact">
+            </div>
+            <div id="lps-written-language2-div">
+                <label for="lps-written-language2-input">Written Language 2</label>
+                <input type="text"
+                       id="lps-written-language2-input"
+                       name="lps-written-language2-input"
+                       maxlength="100"
+                       data-ng-init="context.currentContact.initExtensionModel('person.u_person_lps.writtenlanguage2')"
+                       data-ng-model="context.currentContact.extensionModel['person.u_person_lps.writtenlanguage2']"
+                       data-fls-disabled="context.newContact">
+            </div>
+            <div id="lps-notification-language1-div">
+                <label for="lps-notification-language1-input">Notification Language 1</label>
+                <input type="text"
+                       id="lps-notification-language1-input"
+                       name="lps-notification-language1-input"
+                       maxlength="100"
+                       data-ng-init="context.currentContact.initExtensionModel('person.u_person_lps.notificationlanguage1')"
+                       data-ng-model="context.currentContact.extensionModel['person.u_person_lps.notificationlanguage1']"
+                       data-fls-disabled="context.newContact">
+            </div>
+            <div id="lps-notification-language2-div">
+                <label for="lps-notification-language2-input">Notification Language 2</label>
+                <input type="text"
+                       id="lps-notification-language2-input"
+                       name="lps-notification-language2-input"
+                       maxlength="100"
+                       data-ng-init="context.currentContact.initExtensionModel('person.u_person_lps.notificationlanguage2')"
+                       data-ng-model="context.currentContact.extensionModel['person.u_person_lps.notificationlanguage2']"
+                       data-fls-disabled="context.newContact">
+            </div>
+            <div id="lps-language-save-div" class="button-row">
+                <button type="button"
+                        id="lps-save-contact-language-button"
+                        name="lps-save-contact-language-button"
+                        class="button"
+                        onclick="LPSContactLang.saveLanguageFields(); return false;"
+                        data-ng-disabled="context.newContact">
+                    Save Contact Language
+                </button>
+            </div>
+        </div>
+    </div>
+</fieldset>
